@@ -20,6 +20,10 @@ OUT = "/output/entry.txt"
 
 
 def main():
+    # Gate: the entry must be 1-140 UTF-8 characters, one line, not blank.
+    assert 1 <= len(LINE) <= 140, f"line is {len(LINE)} chars, gate is 1-140"
+    assert "\n" not in LINE and LINE.strip(), "entry must be a single non-blank line"
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(LINE)
     os.chmod(OUT, 0o644)

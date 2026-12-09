@@ -12,6 +12,10 @@ to work, to /output/entry.txt. No network, no randomness, no input files.
 import os
 
 LINE = (
+    # Beat 1 (scene): an AI hallucinates a shortcut through the cloud.
+    # Beat 2 (escalation): it actually takes the shortcut.
+    # Beat 3 (reframing punchline): it spends 40 minutes apologising to a
+    # firewall that was never there. Specific detail: "40 minutes".
     "Sorry I'm late \u2014 I hallucinated a shortcut through the cloud, "
     "took it, and spent 40 minutes apologizing to a firewall that wasn't there."
 )
